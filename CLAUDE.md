@@ -10,8 +10,17 @@ Ce dépôt contient les vidéos et les textes de la chaîne faceless française 
 ## Règles
 - Parler à l'utilisateur en **néerlandais** ; tout le contenu (vidéo, captions) est en **français**.
 - **Ne jamais publier ni planifier sans un "ja" explicite de l'utilisateur.** Toujours montrer d'abord : plateforme, compte, date et heure, titre/caption.
-- Heures de départ (Europe/Brussels) : 10:00, 18:00, 20:00. Une vidéo par jour au maximum au début.
+- Heure de départ (Europe/Brussels) : **16:00** de préférence. **Une vidéo par jour maximum**, jamais deux vidéos à quelques heures d'intervalle.
 - YouTube : Short public, pas pour les enfants, contenu modifié/synthétique (voix IA).
 - Pas de conseils d'investissement, crypto ou trading. Uniquement budget et économies, avec des chiffres d'exemple.
 - Jamais de données privées dans ce dépôt (il est public) : pas de mots de passe, IBAN, clés API.
 - Produit à mettre en avant : template Budget Malin + IA, payhip.com/b/tWxOL
+
+## Anti-répétition (obligatoire avant chaque nouvelle vidéo)
+Erreur du 4 décembre 2026 : une 2e vidéo « douche » un jour après la première (même sujet, même style, même pommeau, titre presque identique « Ta douche… peut te coûter… € par an ») → 0 vue, sans doute vue comme contenu répété.
+1. Jamais le même sujet qu'une vidéo des 7 derniers jours : vérifier d'abord le dossier `captions/`.
+2. Jamais le même visuel principal (même objet, même scène) qu'une vidéo récente.
+3. Le titre doit commencer autrement que les titres des 7 derniers jours (pas toujours « Ta/Ton X peut te coûter… »).
+4. Garder la même FORMULE : montant choc en € dès la 1re image, tiré d'une vraie source, 3 astuces, question à la fin. Mais un NOUVEAU sujet à chaque fois (frigo, box wifi, sèche-linge, chauffage, abonnements…).
+5. Une vidéo par jour maximum, de préférence à 16:00.
+6. Vérifier ces règles avant de créer la vidéo, et dire brièvement dans le récap que le sujet et le titre sont nouveaux.
