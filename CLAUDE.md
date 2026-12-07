@@ -9,7 +9,7 @@ Ce dépôt contient les vidéos et les textes de la chaîne faceless française 
 
 ## Règles
 - Parler à l'utilisateur en **néerlandais** ; tout le contenu (vidéo, captions) est en **français**.
-- **Ne jamais publier ni planifier sans un "ja" explicite de l'utilisateur.** Toujours montrer d'abord : plateforme, compte, date et heure, titre/caption.
+- **Planification :** quand l'utilisateur demande de créer une vidéo ET donne l'heure de publication dans la même demande (ex. « fais 2 vidéos, une pour 10h et une pour 16h »), cette demande vaut accord : programmer directement dès que la vidéo est prête (YouTube Short public, pas pour les enfants, contenu IA), puis lui envoyer le récap (plateforme, date et heure, titre). Si aucune heure n'est donnée, ou s'il y a un doute, demander un "ja" avant de programmer. Si l'heure demandée est déjà passée ou trop proche, programmer à l'heure utile la plus proche et le dire.
 - Heures de départ (Europe/Brussels) : **2 vidéos par jour**, de préférence **10:00 et 16:00** (au moins 5–6 h d'écart). Jamais deux vidéos à moins de quelques heures d'intervalle.
 - YouTube : Short public, pas pour les enfants, contenu modifié/synthétique (voix IA).
 - Pas de conseils d'investissement, crypto ou trading. Uniquement budget et économies, avec des chiffres d'exemple.
