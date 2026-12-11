@@ -29,3 +29,8 @@ Erreur du 4 décembre 2026 : une 2e vidéo « douche » un jour après la premi�
 Titres « Tu + verbe + X € … sans le savoir » (gaspillage 1,2k, eau 1,1k, achats 1k, café 1k) battent les titres « Sujet : chiffre » (courses -51 % : 223 vues, livraison : 388 vues).
 - Toujours commencer le titre ET la voix par « Tu … » + un montant en € (pas un pourcentage, pas une marque).
 - Durée cible 22–26 s (les vidéos de 29–30 s font moins).
+
+## Leçon du 11 décembre 2026 (forfait : 4 vues, 80 % ont balayé)
+- Un sujet déjà traité sur la chaîne (même il y a plus de 7 jours, ex. forfait en novembre) = à éviter : vérifier TOUT le dossier `captions/`, pas seulement les 7 derniers jours.
+- Varier le look de la 1re image (couleur de fond, gros objet/emoji) : ne pas garder le même fond bleu nuit à chaque vidéo.
+- Préférer un gros montant concret (≈ 800 € et plus) plutôt qu'un petit montant.
