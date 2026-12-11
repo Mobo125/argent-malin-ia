@@ -24,3 +24,8 @@ Erreur du 4 décembre 2026 : une 2e vidéo « douche » un jour après la premi�
 4. Garder la même FORMULE : montant choc en € dès la 1re image, tiré d'une vraie source, 3 astuces, question à la fin. Mais un NOUVEAU sujet à chaque fois (frigo, box wifi, sèche-linge, chauffage, abonnements…).
 5. Deux vidéos par jour maximum, de préférence 10:00 et 16:00, toujours sur deux sujets différents.
 6. Vérifier ces règles avant de créer la vidéo, et dire brièvement dans le récap que le sujet et le titre sont nouveaux.
+
+## Leçon stats (11 décembre 2026)
+Titres « Tu + verbe + X € … sans le savoir » (gaspillage 1,2k, eau 1,1k, achats 1k, café 1k) battent les titres « Sujet : chiffre » (courses -51 % : 223 vues, livraison : 388 vues).
+- Toujours commencer le titre ET la voix par « Tu … » + un montant en € (pas un pourcentage, pas une marque).
+- Durée cible 22–26 s (les vidéos de 29–30 s font moins).
