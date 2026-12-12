@@ -34,3 +34,7 @@ Titres « Tu + verbe + X € … sans le savoir » (gaspillage 1,2k, eau 1,1k, a
 - Un sujet déjà traité sur la chaîne (même il y a plus de 7 jours, ex. forfait en novembre) = à éviter : vérifier TOUT le dossier `captions/`, pas seulement les 7 derniers jours.
 - Varier le look de la 1re image (couleur de fond, gros objet/emoji) : ne pas garder le même fond bleu nuit à chaque vidéo.
 - Préférer un gros montant concret (≈ 800 € et plus) plutôt qu'un petit montant.
+
+## Abonnés (12 décembre 2026 : 9 abonnés pour 10k vues)
+- Fin de chaque Short : « Abonne-toi pour l'astuce de demain ! » (voix + bouton 🔔 ABONNE-TOI), plus « lien en bio ».
+- Le lien Payhip va dans la description (et un commentaire épinglé), plus dans la voix.
