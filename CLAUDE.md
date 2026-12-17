@@ -14,7 +14,7 @@ Ce dépôt contient les vidéos et les textes de la chaîne faceless française 
 - YouTube : Short public, pas pour les enfants, contenu modifié/synthétique (voix IA).
 - Pas de conseils d'investissement, crypto ou trading. Uniquement budget et économies, avec des chiffres d'exemple.
 - Jamais de données privées dans ce dépôt (il est public) : pas de mots de passe, IBAN, clés API.
-- Produit à mettre en avant : template Budget Malin + IA, payhip.com/b/tWxOL
+- (17 déc. 2026) Le lien Payhip / template Budget Malin n'est PLUS mis en avant : objectif n°1 = vues + abonnés pour la monétisation YouTube. Pas de lien produit dans la voix, l'écran ni la description.
 
 ## Anti-répétition (obligatoire avant chaque nouvelle vidéo)
 Erreur du 4 décembre 2026 : une 2e vidéo « douche » un jour après la première (même sujet, même style, même pommeau, titre presque identique « Ta douche… peut te coûter… € par an ») → 0 vue, sans doute vue comme contenu répété.
@@ -36,8 +36,8 @@ Titres « Tu + verbe + X € … sans le savoir » (gaspillage 1,2k, eau 1,1k, a
 - Préférer un gros montant concret (≈ 800 € et plus) plutôt qu'un petit montant.
 
 ## Abonnés (12 décembre 2026 : 9 abonnés pour 10k vues)
-- Fin de chaque Short : « Abonne-toi pour l'astuce de demain ! » (voix + bouton 🔔 ABONNE-TOI), plus « lien en bio ».
-- Le lien Payhip va dans la description (et un commentaire épinglé), plus dans la voix.
+- Fin de chaque Short : « Abonne-toi pour l'astuce de demain ! » (voix + bouton 🔔 ABONNE-TOI), plus de « lien en bio ».
+- Plus de lien Payhip (voir Règles).
 
 ## Leçon du 17 décembre 2026
 - Gagnants : sujets universels du quotidien + gros montant (midi 1,2k, vêtements 1k, café 1k, chauffage/Noël 950, téléphone 780, salaire 670 en 1 jour).
