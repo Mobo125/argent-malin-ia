@@ -38,3 +38,8 @@ Titres « Tu + verbe + X € … sans le savoir » (gaspillage 1,2k, eau 1,1k, a
 ## Abonnés (12 décembre 2026 : 9 abonnés pour 10k vues)
 - Fin de chaque Short : « Abonne-toi pour l'astuce de demain ! » (voix + bouton 🔔 ABONNE-TOI), plus « lien en bio ».
 - Le lien Payhip va dans la description (et un commentaire épinglé), plus dans la voix.
+
+## Leçon du 17 décembre 2026
+- Gagnants : sujets universels du quotidien + gros montant (midi 1,2k, vêtements 1k, café 1k, chauffage/Noël 950, téléphone 780, salaire 670 en 1 jour).
+- Perdants : sujets de niche (chien 2 vues — publié 1h30 avant une autre vidéo —, salle de sport 150, forfait 9).
+- Jamais deux vidéos à moins de 3 h d'intervalle : la 1re meurt.
